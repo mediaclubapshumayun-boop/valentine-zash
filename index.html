@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Be My Valentine ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- background music -->
+<audio id="bgMusic" src="assets/song.mp3" loop></audio>
+
+<!-- floating hearts -->
+<div class="hearts"></div>
+
+<!-- GAME SCREEN -->
+<div class="window" id="game">
+  <h1>Will you be my Valentine?</h1>
+
+  <!-- bunny GIF -->
+  <img src="https://media.tenor.com/3x63SN7V2mAAAAAC/kawaii-cute-bunny.gif" class="cat">
+
+  <div class="buttons">
+    <button id="noBtn">NO</button>
+    <button id="yesBtn">YES</button>
+  </div>
+
+  <p class="hint">try pressing no 🤭</p>
+</div>
+
+<!-- LOVE SCREEN -->
+<div class="window hidden" id="love">
+  <h1>Yay!! I love you so much ❤️</h1>
+
+  <p>
+    You make my world brighter every single day.
+    Thank you for being my happiness,
+    my comfort,
+    and my favorite person.
+    Happy Valentine’s Day 💖
+  </p>
+
+  <div class="photo">Add our photo here 🥰</div>
+
+  <button onclick="location.reload()">Replay</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
